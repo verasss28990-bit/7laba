@@ -1,0 +1,22 @@
+.review-list {
+  margin-bottom: 20px;
+}
+
+.reviews-container {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.review-item {
+  padding: 8px 0;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.review-text {
+  line-height: 1.5;
+}

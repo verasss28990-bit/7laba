@@ -1,0 +1,23 @@
+.lab-item {
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.lab-item:hover {
+  background-color: rgba(25, 118, 210, 0.08);
+}
+
+.menu-item {
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+@media (max-width: 600px) {
+  .MuiDrawer-paper {
+    width: 280px !important;
+  }
+}
